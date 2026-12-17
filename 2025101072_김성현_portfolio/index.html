@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="header">
+        <nav class="navbar">
+            <a href="#hero" class="logo">Portfolio</a>
+
+            <button type="button" class="menu-toggle"
+                    aria-label="메뉴 열기">☰</button>
+
+            <ul class="nav-menu">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="hero">
+            <h1>김성현</h1>
+            <p>게임 개발자가 되고 싶은 학생</p>
+            <a href="#projects">프로젝트 보기</a>
+        </section>
+
+        <section id="about">
+            <h2 data-aos="fade-up">About Me</h2>
+
+            <div class="about-content" data-aos="fade-up">
+                <div class="about-text">
+                    <h3>자기소개</h3>
+                    <p>게임 개발자가 되고 싶은 컴퓨터공학부 학생입니다.</p>
+
+                    <h3>전공</h3>
+                    <p>삼육대학교 컴퓨터공학부 2학년</p>
+
+                    <h3>관심 분야</h3>
+                    <p>게임 개발자</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 data-aos="fade-up">Skills</h2>
+
+            <div class="tab-buttons" data-aos="fade-up">
+                <button type="button" class="tab-button active"
+                        data-tab="languages">
+                    Languages
+                </button>
+
+                <button type="button" class="tab-button"
+                        data-tab="tools">
+                    Tools
+                </button>
+            </div>
+
+            <div id="languages" class="tab-content active">
+                <ul class="skill-list">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Java</li>
+                    <li>C</li>
+                    <li>C#</li>
+                </ul>
+            </div>
+
+            <div id="tools" class="tab-content">
+                <ul class="skill-list">
+                    <li>Visual Studio Code</li>
+                    <li>Visual Studio</li>
+                    <li>Eclipse</li>
+                    <li>GitHub</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 data-aos="fade-up">Projects</h2>
+
+            <div class="project-list">
+
+                <article class="project-card" data-aos="fade-up" data-aos-delay="0">
+                    <img src="images/clone.png"
+                         alt="첫 번째 프로젝트 실행 화면">
+
+                    <div class="project-info">
+                        <h3>프로젝트 1</h3>
+                        <p>웹사이트 클론코딩</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-aos="fade-up" data-aos-delay="150">
+                    <img src="images/toss.png"
+                         alt="두 번째 프로젝트 실행 화면">
+
+                    <div class="project-info">
+                        <h3>프로젝트 2</h3>
+                        <p>토스 클론코딩</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/c.png"
+                         alt="세 번째 프로젝트 실행 화면">
+
+                    <div class="project-info">
+                        <h3>프로젝트 3</h3>
+                        <p>C# 윈도우폼</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 data-aos="fade-up">Contact</h2>
+
+            <div class="contact-info" data-aos="fade-up">
+                <p>
+                    Email:
+                    <a href="mailto:bamtol3067@gmail.com">
+                        bamtol3067@gmail.com
+                    </a>
+                </p>
+
+                <p>
+                    <a href="https://github.com/">
+                        GitHub
+                    </a>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portfolio</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
